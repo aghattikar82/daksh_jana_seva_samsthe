@@ -17,14 +17,14 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-transparent to-transparent"></div>
         </div>
         
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+        <div className="relative z-10 text-center px-4 max-w-5xl mx-auto mt-16">
           <span className="inline-block bg-secondary text-primary-dark font-bold px-4 py-1.5 rounded-full text-sm mb-6 uppercase tracking-wider">
             {t('badge')}
           </span>
-          <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
             {t('title')}
           </h1>
-          <p className="text-xl md:text-2xl text-gray-200 mb-10 font-medium">
+          <p className="text-lg md:text-xl text-gray-200 mb-10 font-medium">
             {t('tagline')}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
