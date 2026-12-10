@@ -1,5 +1,7 @@
 {
   "Navigation": {
+    "brandShort": "Daksh Janaseva",
+    "brandFull": "Daksh Janaseva Samsthe (R)",
     "home": "Home",
     "about": "About",
     "projects": "Projects",
@@ -9,12 +11,23 @@
     "volunteer": "Volunteer",
     "contact": "Contact"
   },
+  "Footer": {
+    "desc": "Empowering Communities, Transforming Lives.",
+    "links": "Quick Links",
+    "contact": "Contact Us",
+    "rights": "All rights reserved."
+  },
   "Hero": {
+    "badge": "Non-Profit Organization",
     "title": "Daksh Janaseva Samsthe (R)",
     "tagline": "Empowering Communities, Transforming Lives.",
     "donate": "Donate Now",
     "volunteer": "Join as Volunteer",
-    "projects": "Our Projects"
+    "projects": "Our Projects",
+    "stat1Desc": "Empowering through knowledge",
+    "stat2Desc": "Food for the needy",
+    "stat3Desc": "Community well-being",
+    "readStory": "Read Our Full Story"
   },
   "About": {
     "title": "About Us",
@@ -31,7 +44,10 @@
     "leadershipTitle": "Leadership Team",
     "president": "President",
     "secretary": "Secretary",
-    "coreMember": "Core Member"
+    "coreMember": "Core Member",
+    "leader1": "Suresh G",
+    "leader2": "Ramesh M",
+    "leader3": "Anita K"
   },
   "Projects": {
     "title": "Our Projects",
@@ -61,5 +77,104 @@
       "title": "Women Empowerment",
       "desc": "Skill development and self-reliance programs for women."
     }
+  },
+  "Gallery": {
+    "title": "Our Gallery",
+    "subtitle": "Glimpses of our community work, social gatherings, and events.",
+    "photos": "Photos",
+    "videos": "Videos",
+    "viewEvent": "View Full Event"
+  },
+  "Events": {
+    "title": "Events & Gatherings",
+    "subtitle": "Join us in our upcoming social programs and reflect on our past gatherings.",
+    "pastEvents": "Past Events",
+    "viewDetails": "View Event Details",
+    "back": "Back to All Events",
+    "about": "About this Event",
+    "gallery": "Event Gallery",
+    "photosCount": "Photos",
+    "annadanam": {
+      "title": "Ram Navami Annadanam",
+      "date": "April 17, 2024",
+      "loc": "Kalaburagi City",
+      "desc": "Successfully served over 500+ meals to the community during the auspicious occasion of Sri Rama Navami."
+    },
+    "inauguration": {
+      "title": "Trust Inauguration Ceremony",
+      "date": "March 10, 2024",
+      "loc": "Main Office, Kalaburagi",
+      "desc": "The official opening of Daksh Janaseva Samsthe with local leaders and community members."
+    },
+    "tree": {
+      "title": "Monsoon Tree Plantation",
+      "date": "July 05, 2024",
+      "loc": "Rural Outskirts",
+      "desc": "Planted 100+ saplings to promote environmental sustainability and greener surroundings."
+    },
+    "education": {
+      "title": "School Kit & Book Distribution",
+      "date": "June 15, 2024",
+      "loc": "Government Schools, Kalaburagi",
+      "desc": "Distributed notebooks, school bags, and stationery kits to underprivileged school children to support their academic journey."
+    },
+    "health": {
+      "title": "Free Rural Health Checkup Camp",
+      "date": "August 18, 2024",
+      "loc": "Kalaburagi Rural",
+      "desc": "Organized a free general health screening, blood pressure check, and medicine distribution camp for local residents."
+    }
+  },
+  "Volunteer": {
+    "title": "Become a Volunteer",
+    "subtitle": "Join our mission to create sustainable social impact. Your time and skills can change lives.",
+    "whyJoin": "Why Join Us?",
+    "reason1": "Make a real difference in your local community.",
+    "reason2": "Gain valuable social work experience.",
+    "reason3": "Be part of a passionate and driven team.",
+    "formTitle": "Volunteer Application",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "areas": "Areas of Interest",
+    "optAnnadanam": "Annadanam",
+    "optEducation": "Education Support",
+    "optHealth": "Health Camps",
+    "optTree": "Tree Plantation",
+    "submit": "Submit Application"
+  },
+  "Donate": {
+    "title": "Make a Donation",
+    "subtitle": "Every contribution makes a meaningful difference in someone's life.",
+    "causeTitle": "Support Our Cause",
+    "causeDesc": "100% of your donation goes directly towards our social initiatives like Annadanam and Education Support.",
+    "upiTitle": "Scan to Pay (UPI)",
+    "qrPlaceholder": "[ UPI QR CODE ]",
+    "bankTitle": "Bank Transfer",
+    "accountNameLabel": "Account Name",
+    "accountNameValue": "Daksh Janaseva Samsthe (R)",
+    "accountNumberLabel": "Account Number",
+    "ifscLabel": "IFSC Code",
+    "bankBranchLabel": "Bank & Branch",
+    "bankBranchValue": "State Bank of India, Kalaburagi"
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "Have questions or want to collaborate? We'd love to hear from you.",
+    "getInTouch": "Get in Touch",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "address": "Kalaburagi, Karnataka, India",
+    "phone": "+91 99999 99999",
+    "email": "contact@dakshjanaseva.org",
+    "formTitle": "Send us a Message",
+    "name": "Your Name",
+    "namePlaceholder": "Your Full Name",
+    "emailInput": "Your Email",
+    "emailPlaceholder": "you@example.com",
+    "message": "Your Message",
+    "messagePlaceholder": "Write your message here...",
+    "submit": "Send Message"
   }
 }

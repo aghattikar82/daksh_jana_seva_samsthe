@@ -1,65 +1,180 @@
 {
   "Navigation": {
+    "brandShort": "ದಕ್ಷ ಜನಸೇವಾ",
+    "brandFull": "ದಕ್ಷ ಜನಸೇವಾ ಸಂಸ್ಥೆ (ರಿ)",
     "home": "ಮುಖಪುಟ",
     "about": "ನಮ್ಮ ಬಗ್ಗೆ",
     "projects": "ಯೋಜನೆಗಳು",
     "gallery": "ಗ್ಯಾಲರಿ",
     "events": "ಕಾರ್ಯಕ್ರಮಗಳು",
     "donate": "ದಾನ ಮಾಡಿ",
-    "volunteer": "ಸ್ವಯಂಸೇವಕರಾಗಿ ಸೇರಿ",
+    "volunteer": "ಸ್ವಯಂಸೇವಕರಾಗಿ",
     "contact": "ಸಂಪರ್ಕಿಸಿ"
   },
+  "Footer": {
+    "desc": "ಸಮುದಾಯಗಳ ಸಬಲೀಕರಣ, ಜೀವನಗಳ ಪರಿವರ್ತನೆ.",
+    "links": "ಪ್ರಮುಖ ಲಿಂಕ್‌ಗಳು",
+    "contact": "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+    "rights": "ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ."
+  },
   "Hero": {
+    "badge": "ಲಾಭರಹಿತ ಸೇವಾ ಸಂಸ್ಥೆ",
     "title": "ದಕ್ಷ ಜನಸೇವಾ ಸಂಸ್ಥೆ (ರಿ)",
     "tagline": "ಸಮುದಾಯಗಳ ಸಬಲೀಕರಣ, ಜೀವನಗಳ ಪರಿವರ್ತನೆ.",
     "donate": "ಈಗಲೇ ದಾನ ಮಾಡಿ",
     "volunteer": "ಸ್ವಯಂಸೇವಕರಾಗಿ ಸೇರಿ",
-    "projects": "ನಮ್ಮ ಯೋಜನೆಗಳು"
+    "projects": "ನಮ್ಮ ಯೋಜನೆಗಳು",
+    "stat1Desc": "ಜ್ಞಾನದ ಮೂಲಕ ಸಬಲೀಕರಣ",
+    "stat2Desc": "ಅಗತ್ಯವಿರುವವರಿಗೆ ಅನ್ನ",
+    "stat3Desc": "ಸಮುದಾಯದ ಯೋಗಕ್ಷೇಮ",
+    "readStory": "ನಮ್ಮ ಸಂಪೂರ್ಣ ಕಥೆಯನ್ನು ಓದಿ"
   },
   "About": {
-    "title": "About Us",
-    "intro": "Daksh Janaseva Samsthe is a dedicated non-profit organization committed to uplifting the marginalized and driving sustainable social change in Kalaburagi.",
-    "missionTitle": "Our Mission",
-    "missionDesc": "To empower individuals and communities through accessible healthcare, quality education, and sustainable livelihood programs, fostering an environment of equality and justice.",
-    "visionTitle": "Our Vision",
-    "visionDesc": "A society where every individual has access to basic human rights, opportunities for growth, and the ability to lead a life of dignity.",
-    "objectivesTitle": "Our Objectives",
-    "obj1": "Eradicate hunger through Annadanam programs.",
-    "obj2": "Provide educational support to underprivileged children.",
-    "obj3": "Organize regular health camps in rural areas.",
-    "obj4": "Promote environmental sustainability through tree plantation.",
-    "leadershipTitle": "Leadership Team",
-    "president": "President",
-    "secretary": "Secretary",
-    "coreMember": "Core Member"
+    "title": "ನಮ್ಮ ಬಗ್ಗೆ",
+    "intro": "ದಕ್ಷ ಜನಸೇವಾ ಸಂಸ್ಥೆಯು ಕಲಬುರಗಿಯಲ್ಲಿ ಸುಸ್ಥಿರ ಸಾಮಾಜಿಕ ಬದಲಾವಣೆಯನ್ನು ತರಲು ಮತ್ತು ಬಡವರ ಉದ್ಧಾರಕ್ಕಾಗಿ ಶ್ರಮಿಸುತ್ತಿರುವ ಲಾಭರಹಿತ ಸಂಸ್ಥೆಯಾಗಿದೆ.",
+    "missionTitle": "ನಮ್ಮ ಗುರಿ",
+    "missionDesc": "ಸುಲಭವಾಗಿ ಲಭ್ಯವಾಗುವ ಆರೋಗ್ಯ ಸೇವೆ, ಗುಣಮಟ್ಟದ ಶಿಕ್ಷಣ ಮತ್ತು ಸುಸ್ಥಿರ ಜೀವನೋಪಾಯ ಕಾರ್ಯಕ್ರಮಗಳ ಮೂಲಕ ಸಮುದಾಯಗಳನ್ನು ಸಬಲೀಕರಣಗೊಳಿಸುವುದು.",
+    "visionTitle": "ನಮ್ಮ ದೃಷ್ಟಿಕೋನ",
+    "visionDesc": "ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಮೂಲಭೂತ ಹಕ್ಕುಗಳು, ಬೆಳೆಯಲು ಅವಕಾಶಗಳು ಮತ್ತು ಘನತೆಯಿಂದ ಬದುಕುವ ಅವಕಾಶವಿರುವ ಸಮಾಜ ನಿರ್ಮಾಣ.",
+    "objectivesTitle": "ನಮ್ಮ ಉದ್ದೇಶಗಳು",
+    "obj1": "ಅನ್ನದಾನ ಕಾರ್ಯಕ್ರಮಗಳ ಮೂಲಕ ಹಸಿವು ಮುಕ್ತ ಸಮಾಜ ನಿರ್ಮಾಣ.",
+    "obj2": "ಬಡ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲ ನೀಡುವುದು.",
+    "obj3": "ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ನಿಯಮಿತ ಆರೋಗ್ಯ ಶಿಬಿರಗಳ ಆಯೋಜನೆ.",
+    "obj4": "ವೃಕ್ಷಾರೋಹಣದ ಮೂಲಕ ಪರಿಸರ ಸಂರಕ್ಷಣೆ.",
+    "leadershipTitle": "ನಾಯಕತ್ವ ತಂಡ",
+    "president": "ಅಧ್ಯಕ್ಷರು",
+    "secretary": "ಕಾರ್ಯದರ್ಶಿ",
+    "coreMember": "ಪ್ರಮುಖ ಸದಸ್ಯರು",
+    "leader1": "ಸುರೇಶ್ ಜಿ",
+    "leader2": "ರಮೇಶ್ ಎಂ",
+    "leader3": "ಅನಿತಾ ಕೆ"
   },
   "Projects": {
-    "title": "Our Projects",
-    "subtitle": "Discover the initiatives we are running to create a positive impact in our community.",
-    "learnMore": "Learn More",
+    "title": "ನಮ್ಮ ಯೋಜನೆಗಳು",
+    "subtitle": "ನಮ್ಮ ಸಮುದಾಯದಲ್ಲಿ ಸಕಾರಾತ್ಮಕ ಪ್ರಭಾವ ಬೀರಲು ನಾವು ಕೈಗೊಂಡಿರುವ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಅನ್ವೇಷಿಸಿ.",
+    "learnMore": "ಹೆಚ್ಚು ತಿಳಿಯಿರಿ",
     "annadanam": {
-      "title": "Annadanam",
-      "desc": "Providing nutritious meals to the hungry and marginalized."
+      "title": "ಅನ್ನದಾನ",
+      "desc": "ಹಸಿದವರಿಗೆ ಮತ್ತು ನಿರ್ಗತಿಕರಿಗೆ ಪೌಷ್ಟಿಕ ಆಹಾರ ವಿತರಣೆ."
     },
     "education": {
-      "title": "Education Support",
-      "desc": "Empowering children with books, uniforms, and scholarships."
+      "title": "ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲ",
+      "desc": "ಮಕ್ಕಳಿಗೆ ಪುಸ್ತಕ, ಸಮವಸ್ತ್ರ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿವೇತನ ನೀಡುವುದು."
     },
     "health": {
-      "title": "Health Camps",
-      "desc": "Free medical checkups and medicine distribution in rural areas."
+      "title": "ಆರೋಗ್ಯ ಶಿಬಿರಗಳು",
+      "desc": "ಗ್ರಾಮೀಣ ಭಾಗದಲ್ಲಿ ಉಚಿತ ವೈದ್ಯಕೀಯ ತಪಾಸಣೆ ಮತ್ತು ಔಷಧಿ ವಿತರಣೆ."
     },
     "blood": {
-      "title": "Blood Donation",
-      "desc": "Organizing blood donation drives to save lives."
+      "title": "ರಕ್ತದಾನ",
+      "desc": "ಜೀವ ಉಳಿಸಲು ರಕ್ತದಾನ ಶಿಬಿರಗಳ ಆಯೋಜನೆ."
     },
     "tree": {
-      "title": "Tree Plantation",
-      "desc": "Creating a greener tomorrow by planting thousands of saplings."
+      "title": "ವೃಕ್ಷಾರೋಹಣ",
+      "desc": "ಸಾವಿರಾರು ಸಸಿಗಳನ್ನು ನೆಡುವ ಮೂಲಕ ಹಸಿರು ಪರಿಸರ ನಿರ್ಮಾಣ."
     },
     "women": {
-      "title": "Women Empowerment",
-      "desc": "Skill development and self-reliance programs for women."
+      "title": "ಮಹಿಳಾ ಸಬಲೀಕರಣ",
+      "desc": "ಮಹಿಳೆಯರಿಗೆ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಸ್ವಾವಲಂಬನೆ ಕಾರ್ಯಕ್ರಮಗಳು."
     }
+  },
+  "Gallery": {
+    "title": "ನಮ್ಮ ಗ್ಯಾಲರಿ",
+    "subtitle": "ನಮ್ಮ ಸಾಮಾಜಿಕ ಕಾರ್ಯಗಳು ಮತ್ತು ಕಾರ್ಯಕ್ರಮಗಳ ಒಂದು ನೋಟ.",
+    "photos": "ಚಿತ್ರಗಳು",
+    "videos": "ವೀಡಿಯೊಗಳು",
+    "viewEvent": "ಸಂಪೂರ್ಣ ಕಾರ್ಯಕ್ರಮ ವೀಕ್ಷಿಸಿ"
+  },
+  "Events": {
+    "title": "ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಸಭೆಗಳು",
+    "subtitle": "ನಮ್ಮ ಮುಂಬರುವ ಸಾಮಾಜಿಕ ಕಾರ್ಯಕ್ರಮಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳಿ ಮತ್ತು ಹಿಂದಿನ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ವೀಕ್ಷಿಸಿ.",
+    "pastEvents": "ಹಿಂದಿನ ಕಾರ್ಯಕ್ರಮಗಳು",
+    "viewDetails": "ಕಾರ್ಯಕ್ರಮದ ವಿವರಗಳನ್ನು ವೀಕ್ಷಿಸಿ",
+    "back": "ಎಲ್ಲಾ ಕಾರ್ಯಕ್ರಮಗಳಿಗೆ ಹಿಂತಿರುಗಿ",
+    "about": "ಈ ಕಾರ್ಯಕ್ರಮದ ಬಗ್ಗೆ",
+    "gallery": "ಕಾರ್ಯಕ್ರಮದ ಗ್ಯಾಲರಿ",
+    "photosCount": "ಚಿತ್ರಗಳು",
+    "annadanam": {
+      "title": "ರಾಮ ನವಮಿ ಅನ್ನದಾನ",
+      "date": "ಏಪ್ರಿಲ್ 17, 2024",
+      "loc": "ಕಲಬುರಗಿ ನಗರ",
+      "desc": "ಶ್ರೀ ರಾಮ ನವಮಿಯ ಶುಭ ಸಂದರ್ಭದಲ್ಲಿ ಸಮುದಾಯಕ್ಕೆ 500 ಕ್ಕೂ ಹೆಚ್ಚು ಊಟವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಬಡಿಸಲಾಗಿದೆ."
+    },
+    "inauguration": {
+      "title": "ಸಂಸ್ಥೆಯ ಉದ್ಘಾಟನಾ ಸಮಾರಂಭ",
+      "date": "ಮಾರ್ಚ್ 10, 2024",
+      "loc": "ಮುಖ್ಯ ಕಚೇರಿ, ಕಲಬುರಗಿ",
+      "desc": "ಸ್ಥಳೀಯ ಮುಖಂಡರು ಮತ್ತು ಸಮುದಾಯದವರೊಂದಿಗೆ ದಕ್ಷ ಜನಸೇವಾ ಸಂಸ್ಥೆಯ ಅಧಿಕೃತ ಉದ್ಘಾಟನೆ."
+    },
+    "tree": {
+      "title": "ಮುಂಗಾರು ವೃಕ್ಷಾರೋಹಣ",
+      "date": "ಜುಲೈ 05, 2024",
+      "loc": "ಗ್ರಾಮೀಣ ಹೊರವಲಯ",
+      "desc": "ಪರಿಸರ ಸುಸ್ಥಿರತೆ ಮತ್ತು ಹಸಿರು ಪರಿಸರವನ್ನು ಉತ್ತೇಜಿಸಲು 100 ಕ್ಕೂ ಹೆಚ್ಚು ಸಸಿಗಳನ್ನು ನೆಡಲಾಯಿತು."
+    },
+    "education": {
+      "title": "ಶಾಲಾ ಕಿಟ್ ಮತ್ತು ಪುಸ್ತಕ ವಿತರಣೆ",
+      "date": "ಜೂನ್ 15, 2024",
+      "loc": "ಸರ್ಕಾರಿ ಶಾಲೆಗಳು, ಕಲಬುರಗಿ",
+      "desc": "ಬಡ ಶಾಲಾ ಮಕ್ಕಳ ವಿದ್ಯಾಭ್ಯಾಸಕ್ಕೆ ನೆರವಾಗಲು ನೋಟ್‌ಬುಕ್, ಶಾಲಾ ಬ್ಯಾಗ್ ಮತ್ತು ಲೇಖನ ಸಾಮಗ್ರಿಗಳನ್ನು ವಿತರಿಸಲಾಯಿತು."
+    },
+    "health": {
+      "title": "ಉಚಿತ ಗ್ರಾಮೀಣ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಶಿಬಿರ",
+      "date": "ಆಗಸ್ಟ್ 18, 2024",
+      "loc": "ಕಲಬುರಗಿ ಗ್ರಾಮೀಣ",
+      "desc": "ಸ್ಥಳೀಯ ನಿವಾಸಿಗಳಿಗಾಗಿ ಉಚಿತ ಆರೋಗ್ಯ ತಪಾಸಣೆ, ರಕ್ತದೊತ್ತಡ ಪರೀಕ್ಷೆ ಮತ್ತು ಔಷಧಿ ವಿತರಣಾ ಶಿಬಿರವನ್ನು ಆಯೋಜಿಸಲಾಗಿತ್ತು."
+    }
+  },
+  "Volunteer": {
+    "title": "ಸ್ವಯಂಸೇವಕರಾಗಿ ಸೇರಿ",
+    "subtitle": "ಸುಸ್ಥಿರ ಸಾಮಾಜಿಕ ಬದಲಾವಣೆ ತರುವ ನಮ್ಮ ಗುರಿಯಲ್ಲಿ ಕೈಜೋಡಿಸಿ. ನಿಮ್ಮ ಸಮಯ ಮತ್ತು ಕೌಶಲ್ಯವು ಜೀವಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು.",
+    "whyJoin": "ನಮ್ಮೊಂದಿಗೆ ಏಕೆ ಸೇರಬೇಕು?",
+    "reason1": "ನಿಮ್ಮ ಸ್ಥಳೀಯ ಸಮುದಾಯದಲ್ಲಿ ನೈಜ ಬದಲಾವಣೆ ತನ್ನಿ.",
+    "reason2": "ಮೌಲ್ಯಯುತ ಸಾಮಾಜಿಕ ಕಾರ್ಯದ ಅನುಭವ ಪಡೆಯಿರಿ.",
+    "reason3": "ಉತ್ಸಾಹಿ ತಂಡದ ಭಾಗವಾಗಿರಿ.",
+    "formTitle": "ಸ್ವಯಂಸೇವಕ ಅರ್ಜಿ",
+    "name": "ಪೂರ್ಣ ಹೆಸರು",
+    "phone": "ದೂರವಾಣಿ ಸಂಖ್ಯೆ",
+    "email": "ಇಮೇಲ್ ವಿಳಾಸ",
+    "areas": "ಆಸಕ್ತಿಯ ಕ್ಷೇತ್ರಗಳು",
+    "optAnnadanam": "ಅನ್ನದಾನ",
+    "optEducation": "ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲ",
+    "optHealth": "ಆರೋಗ್ಯ ಶಿಬಿರಗಳು",
+    "optTree": "ವೃಕ್ಷಾರೋಹಣ",
+    "submit": "ಅರ್ಜಿ ಸಲ್ಲಿಸಿ"
+  },
+  "Donate": {
+    "title": "ದಾನ ಮಾಡಿ",
+    "subtitle": "ನಿಮ್ಮ ಪ್ರತಿಯೊಂದು ಕೊಡುಗೆಯು ಒಬ್ಬರ ಜೀವನದಲ್ಲಿ ಅರ್ಥಪೂರ್ಣ ಬದಲಾವಣೆಯನ್ನು ತರುತ್ತದೆ.",
+    "causeTitle": "ನಮ್ಮ ಸೇವಾ ಕಾರ್ಯಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ",
+    "causeDesc": "ನಿಮ್ಮ ದೇಣಿಗೆಯ 100% ಅನ್ನದಾನ ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಬೆಂಬಲದಂತಹ ನಮ್ಮ ಸಾಮಾಜಿಕ ಉಪಕ್ರಮಗಳಿಗೆ ನೇರವಾಗಿ ಬಳಸಲ್ಪಡುತ್ತದೆ.",
+    "upiTitle": "ಪಾವತಿಸಲು ಸ್ಕ್ಯಾನ್ ಮಾಡಿ (UPI)",
+    "qrPlaceholder": "[ UPI QR ಕೋಡ್ ]",
+    "bankTitle": "ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ",
+    "accountNameLabel": "ಖಾತೆಯ ಹೆಸರು",
+    "accountNameValue": "ದಕ್ಷ ಜನಸೇವಾ ಸಂಸ್ಥೆ (ರಿ)",
+    "accountNumberLabel": "ಖಾತೆ ಸಂಖ್ಯೆ",
+    "ifscLabel": "IFSC ಕೋಡ್",
+    "bankBranchLabel": "ಬ್ಯಾಂಕ್ ಮತ್ತು ಶಾಖೆ",
+    "bankBranchValue": "ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಆಫ್ ಇಂಡಿಯಾ, ಕಲಬುರಗಿ"
+  },
+  "Contact": {
+    "title": "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+    "subtitle": "ಪ್ರಶ್ನೆಗಳಿವೆಯೇ ಅಥವಾ ನಮ್ಮೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಲು ಬಯಸುವಿರಾ? ನಿಮ್ಮಿಂದ ಕೇಳಲು ನಮಗೆ ಸಂತೋಷ.",
+    "getInTouch": "ಸಂಪರ್ಕದಲ್ಲಿರಿ",
+    "addressLabel": "ವಿಳಾಸ",
+    "phoneLabel": "ದೂರವಾಣಿ",
+    "emailLabel": "ಇಮೇಲ್",
+    "address": "ಕಲಬುರಗಿ, ಕರ್ನಾಟಕ, ಭಾರತ",
+    "phone": "+91 99999 99999",
+    "email": "contact@dakshjanaseva.org",
+    "formTitle": "ನಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ",
+    "name": "ನಿಮ್ಮ ಹೆಸರು",
+    "namePlaceholder": "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರು",
+    "emailInput": "ನಿಮ್ಮ ಇಮೇಲ್",
+    "emailPlaceholder": "you@example.com",
+    "message": "ನಿಮ್ಮ ಸಂದೇಶ",
+    "messagePlaceholder": "ನಿಮ್ಮ ಸಂದೇಶವನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ...",
+    "submit": "ಸಂದೇಶ ಕಳುಹಿಸಿ"
   }
 }

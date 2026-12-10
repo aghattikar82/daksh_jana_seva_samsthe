@@ -1,81 +1,82 @@
-import {useTranslations} from 'next-intl';
-import {Link} from '@/i18n/routing';
-import { Heart, Users, Calendar, ArrowRight } from 'lucide-react';
+import { ArrowRight, Heart, Users, Calendar } from "lucide-react";
+import { Link } from '@/i18n/routing';
+import { useTranslations } from 'next-intl';
 
 export default function Home() {
   const t = useTranslations('Hero');
-
+  const a = useTranslations('About');
+  
   return (
     <div className="flex flex-col min-h-screen">
+      
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary to-secondary/80 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-black/20 mix-blend-multiply" />
-        <div className="container mx-auto px-4 py-24 md:py-32 relative z-10 text-center">
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-tight">
+      <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-primary-dark">
+          {/* We will swap this out for a real NGO image later */}
+          <div className="absolute inset-0 pattern-grid opacity-20"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-primary-dark via-transparent to-transparent"></div>
+        </div>
+        
+        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+          <span className="inline-block bg-secondary text-primary-dark font-bold px-4 py-1.5 rounded-full text-sm mb-6 uppercase tracking-wider">
+            {t('badge')}
+          </span>
+          <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 leading-tight drop-shadow-lg">
             {t('title')}
           </h1>
-          <p className="text-xl md:text-2xl mb-10 max-w-2xl mx-auto opacity-90">
+          <p className="text-xl md:text-2xl text-gray-200 mb-10 font-medium">
             {t('tagline')}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Link 
-              href="/donate" 
-              className="px-8 py-3 bg-accent text-primary-dark font-bold rounded-full hover:bg-white hover:scale-105 transition-all shadow-lg w-full sm:w-auto"
-            >
-              {t('donate')}
+            <Link href="/donate" className="w-full sm:w-auto bg-primary text-white hover:bg-secondary hover:text-primary-dark font-bold text-lg px-8 py-4 rounded-full transition-all duration-300 shadow-xl hover:shadow-2xl flex items-center justify-center group">
+              {t('donate')} <Heart className="ml-2 w-5 h-5 group-hover:scale-110 transition-transform" />
             </Link>
-            <Link 
-              href="/volunteer" 
-              className="px-8 py-3 bg-white/10 backdrop-blur-sm border border-white/30 text-white font-semibold rounded-full hover:bg-white/20 transition-all w-full sm:w-auto flex items-center justify-center gap-2"
-            >
-              <Heart className="w-5 h-5" />
+            <Link href="/volunteer" className="w-full sm:w-auto bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white hover:bg-white hover:text-primary-dark font-bold text-lg px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center">
               {t('volunteer')}
-            </Link>
-            <Link 
-              href="/projects" 
-              className="px-8 py-3 text-white font-medium hover:underline flex items-center justify-center gap-2"
-            >
-              {t('projects')} <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
         </div>
       </section>
 
-      {/* About Preview Section */}
-      <section className="py-20 bg-cream">
-        <div className="container mx-auto px-4 text-center max-w-3xl">
-          <h2 className="text-3xl font-bold text-primary mb-6">About Our Mission</h2>
-          <p className="text-gray-600 mb-8 leading-relaxed">
-            Daksh Janaseva Samsthe (R) is dedicated to uplifting the underprivileged, providing education, healthcare, and empowering communities to build a self-reliant society.
-          </p>
-          <Link href="/about" className="text-secondary font-semibold hover:text-primary transition-colors inline-flex items-center gap-1">
-            Learn more about us <ArrowRight className="w-4 h-4" />
+      {/* Quick Stats/Features */}
+      <section className="py-12 bg-white relative z-20 -mt-10 rounded-t-[3rem] shadow-[0_-10px_40px_rgba(0,0,0,0.1)]">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              { icon: Users, title: a('obj2'), desc: t('stat1Desc') },
+              { icon: Heart, title: a('obj1'), desc: t('stat2Desc') },
+              { icon: Calendar, title: a('obj3'), desc: t('stat3Desc') }
+            ].map((stat, i) => {
+              const Icon = stat.icon;
+              return (
+                <div key={i} className="flex items-start gap-4 p-6 rounded-2xl hover:bg-gray-50 transition-colors">
+                  <div className="bg-primary/10 p-4 rounded-full text-primary shrink-0">
+                    <Icon className="w-8 h-8" />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-gray-900 text-lg mb-1">{stat.title}</h3>
+                    <p className="text-gray-500 font-medium">{stat.desc}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Introduction */}
+      <section className="py-20 bg-gray-50">
+        <div className="container mx-auto px-4 max-w-4xl text-center">
+          <h2 className="text-sm font-bold text-primary uppercase tracking-widest mb-3">{a('title')}</h2>
+          <h3 className="text-3xl md:text-5xl font-bold text-gray-900 mb-8 leading-tight">
+            {a('intro')}
+          </h3>
+          <Link href="/about" className="inline-flex items-center text-primary font-bold hover:text-primary-dark transition-colors text-lg">
+            {t('readStory')} <ArrowRight className="ml-2 w-5 h-5" />
           </Link>
         </div>
       </section>
 
-      {/* Featured Services/Projects */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl font-bold text-center text-primary mb-12">Our Core Initiatives</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { title: 'Education Support', icon: Users, desc: 'Providing quality education and resources to children in need.' },
-              { title: 'Health Camps', icon: Heart, desc: 'Organizing free medical checkups and blood donation drives.' },
-              { title: 'Community Events', icon: Calendar, desc: 'Empowering communities through awareness programs and events.' },
-            ].map((item, idx) => (
-              <div key={idx} className="p-8 rounded-2xl bg-cream border border-gray-100 hover:shadow-xl transition-shadow group">
-                <div className="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors text-primary">
-                  <item.icon className="w-7 h-7" />
-                </div>
-                <h3 className="text-xl font-bold mb-3 text-gray-800">{item.title}</h3>
-                <p className="text-gray-600 mb-4">{item.desc}</p>
-                <Link href="/projects" className="text-secondary font-medium text-sm hover:underline">Read more</Link>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
     </div>
   );
 }

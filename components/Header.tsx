@@ -24,7 +24,7 @@ export default function Header() {
         <Link href="/" className="flex items-center space-x-2">
           <Image src="/logo.jpg" alt="Daksh Janaseva Samsthe" width={40} height={40} className="object-contain" />
           <span className="font-bold text-lg text-primary hidden sm:inline-block">
-            Daksh Janaseva
+            {t('brandShort')}
           </span>
         </Link>
 

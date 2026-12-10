@@ -1,13 +1,17 @@
 import { Image as ImageIcon, Video } from 'lucide-react';
 import { Link } from '@/i18n/routing';
+import { useTranslations } from 'next-intl';
 
 export default function GalleryPage() {
+  const t = useTranslations('Gallery');
+  const e = useTranslations('Events');
+
   return (
     <div className="bg-gray-50 min-h-screen pb-20">
       <div className="bg-primary-dark text-white py-20 text-center">
-        <h1 className="text-4xl font-bold mb-4">Our Gallery</h1>
+        <h1 className="text-4xl font-bold mb-4">{t('title')}</h1>
         <p className="max-w-2xl mx-auto text-lg text-gray-200 px-4">
-          Glimpses of our community work, social gatherings, and events.
+          {t('subtitle')}
         </p>
       </div>
 
@@ -16,23 +20,23 @@ export default function GalleryPage() {
         <div className="flex justify-center space-x-4 mb-10">
           <button className="flex items-center space-x-2 bg-primary text-white px-6 py-2 rounded-full font-bold shadow-md">
             <ImageIcon className="w-5 h-5" />
-            <span>Photos</span>
+            <span>{t('photos')}</span>
           </button>
           <button className="flex items-center space-x-2 bg-white text-gray-600 px-6 py-2 rounded-full font-bold shadow-sm hover:bg-gray-50 transition-colors">
             <Video className="w-5 h-5" />
-            <span>Videos</span>
+            <span>{t('videos')}</span>
           </button>
         </div>
 
         {/* Attractive Masonry Grid */}
         <div className="columns-1 sm:columns-2 md:columns-3 lg:columns-4 gap-6 space-y-6">
           {[
-            { id: 1, eventSlug: "annadanam", src: "https://images.unsplash.com/photo-1593113514676-5fa0f455c1b5?q=80&w=800&auto=format&fit=crop", alt: "Food Distribution", tag: "Ram Navami Annadanam", height: "h-[300px]" },
-            { id: 2, eventSlug: "education", src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop", alt: "Education Support", tag: "Education Program", height: "h-[450px]" },
-            { id: 3, eventSlug: "inauguration", src: "https://images.unsplash.com/photo-1488521281863-3457698cf4b1?q=80&w=800&auto=format&fit=crop", alt: "Happy Children", tag: "Trust Inauguration", height: "h-[250px]" },
-            { id: 4, eventSlug: "tree-plantation", src: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=800&auto=format&fit=crop", alt: "Tree Plantation", tag: "Monsoon Tree Plantation", height: "h-[400px]" },
-            { id: 5, eventSlug: "health", src: "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?q=80&w=800&auto=format&fit=crop", alt: "Health Camp", tag: "Rural Health Camp", height: "h-[350px]" },
-            { id: 6, eventSlug: "inauguration", src: "https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800&auto=format&fit=crop", alt: "Community Gathering", tag: "Trust Inauguration", height: "h-[280px]" }
+            { id: 1, eventSlug: "annadanam", src: "https://images.unsplash.com/photo-1593113514676-5fa0f455c1b5?q=80&w=800&auto=format&fit=crop", alt: e("annadanam.title"), tag: e("annadanam.title"), height: "h-[300px]" },
+            { id: 2, eventSlug: "education", src: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop", alt: e("education.title"), tag: e("education.title"), height: "h-[450px]" },
+            { id: 3, eventSlug: "inauguration", src: "https://images.unsplash.com/photo-1488521281863-3457698cf4b1?q=80&w=800&auto=format&fit=crop", alt: e("inauguration.title"), tag: e("inauguration.title"), height: "h-[250px]" },
+            { id: 4, eventSlug: "tree-plantation", src: "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=800&auto=format&fit=crop", alt: e("tree.title"), tag: e("tree.title"), height: "h-[400px]" },
+            { id: 5, eventSlug: "health", src: "https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?q=80&w=800&auto=format&fit=crop", alt: e("health.title"), tag: e("health.title"), height: "h-[350px]" },
+            { id: 6, eventSlug: "inauguration", src: "https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=800&auto=format&fit=crop", alt: e("inauguration.title"), tag: e("inauguration.title"), height: "h-[280px]" }
           ].map((img) => (
             <Link 
               key={img.id} 
@@ -50,7 +54,7 @@ export default function GalleryPage() {
                   {img.tag}
                 </span>
                 <p className="text-white font-bold text-lg leading-tight opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
-                  View Full Event &rarr;
+                  {t('viewEvent')} &rarr;
                 </p>
               </div>
             </Link>
